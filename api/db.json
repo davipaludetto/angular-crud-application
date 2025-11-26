@@ -1,0 +1,55 @@
+{
+  "categorias": [
+    {
+      "id": "1",
+      "nome": "Restaurantes",
+      "descricao": "Lugares para alimentação"
+    },
+    {
+      "id": "2",
+      "nome": "Shoppings",
+      "descricao": "Para fazer compras e passear"
+    },
+    {
+      "id": "3",
+      "nome": "Praias",
+      "descricao": "Lugares para tomar banho com a família"
+    },
+    {
+      "id": "4",
+      "nome": "Bares",
+      "descricao": "Lugares para confraternizar"
+    },
+    {
+      "id": "5",
+      "nome": "Parques",
+      "descricao": "Lugares para sair ao ar livre"
+    }
+  ],
+  "lugares": [
+    {
+      "id": "4527",
+      "nome": "Bar do Zé",
+      "categoria": "Restaurantes",
+      "localizacao": "Maringá",
+      "urlFoto": "https://admin.maringa.com/storage/noticias/bar-ze.webp",
+      "avaliacao": "3"
+    },
+    {
+      "id": "ddc2",
+      "nome": "Praia do Espelho",
+      "categoria": "Praias",
+      "localizacao": "Bahia",
+      "urlFoto": "https://www.melhoresdestinos.com.br/wp-content/uploads/2020/11/praia-do-espelho-capa2019.jpg",
+      "avaliacao": "5"
+    },
+    {
+      "id": "8529",
+      "nome": "Parque do Ingá",
+      "categoria": "Parques",
+      "localizacao": "Maringá",
+      "urlFoto": "https://dynamic-media-cdn.tripadvisor.com/media/photo-o/28/19/4b/c2/foto-suely-sanches-lago.jpg?w=1200&h=-1&s=1",
+      "avaliacao": "4"
+    }
+  ]
+}
